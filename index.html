@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kiosco CESAP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PORTADA -->
+
+    <section class="inicio">
+
+        <div class="inicio-contenido">
+
+            <img
+                class="logo"
+                src="https://tse4.mm.bing.net/th/id/OIP.C0VPluE09K6Imy_OTC-mQwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                alt="Logo CESAP"
+            >
+
+            <h1>Kiosco CESAP</h1>
+
+            <h2>Tu kiosco escolar 🏫</h2>
+
+            <p>
+                Consultá nuestros productos,
+                sus precios y armá tu pedido.
+            </p>
+
+            <a href="#productos" class="boton-principal">
+                Ver productos 🛒
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- BARRA SUPERIOR -->
+
+    <header>
+
+        <div class="nombre-kiosco">
+            🏫 Kiosco CESAP
+        </div>
+
+        <button
+            class="carrito-boton"
+            onclick="abrirCarrito()"
+        >
+            🛒 Carrito
+            (<span id="contador">0</span>)
+        </button>
+
+    </header>
+
+
+    <!-- PRODUCTOS -->
+
+    <main id="productos">
+
+        <div class="titulo-seccion">
+
+            <h2>Nuestros productos</h2>
+
+            <p>
+                Elegí los productos que quieras agregar a tu pedido.
+            </p>
+
+        </div>
+
+
+        <!-- GALLETAS -->
+
+        <section class="categoria">
+
+            <h3>🍪 Galletas</h3>
+
+            <div class="productos-grid">
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse4.mm.bing.net/th/id/OIP.RipTv5MYjvJJ0rb0ogDztQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Galletas Oreo"
+                    >
+
+                    <h4>Galletas Oreo</h4>
+
+                    <div class="precio">$2.800</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Galletas Oreo', 2800)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse3.mm.bing.net/th/id/OIP.Cmhu2EC-4RXV_q-GIFVmmAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Galletas Maná"
+                    >
+
+                    <h4>Galletas Maná</h4>
+
+                    <div class="precio">$2.200</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Galletas Maná', 2200)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://masonlineprod.vtexassets.com/arquivos/ids/301557/Galletitas-Toddy-Con-Chips-De-Chocolate-126gr-1-48467.jpg?v=638312745772700000"
+                        alt="Galletas Toddy"
+                    >
+
+                    <h4>Galletas Toddy</h4>
+
+                    <div class="precio">$2.700</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Galletas Toddy', 2700)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://www.stock.com.py/images/thumbs/0196618.jpeg"
+                        alt="Galletas Cerealmix"
+                    >
+
+                    <h4>Galletas Cerealmix</h4>
+
+                    <div class="precio">$2.500</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Galletas Cerealmix', 2500)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://prod-resize.tiendainglesa.com.uy/images/medium/P581783-1.jpg?20250120200026,Galletas-COFLER-Rellenas-de-Bon-o-Bon-85-gr-en-Tienda-Inglesa"
+                        alt="Galletas Cofler"
+                    >
+
+                    <h4>Galletas Cofler</h4>
+
+                    <div class="precio">$2.100</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Galletas Cofler', 2100)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://distrilog.com.uy/wp-content/uploads/2022/02/HARINAS-DULCES-SECAS-galletitas-cofler-rocklets-cookies-118g.jpg"
+                        alt="Cofler Rocklets"
+                    >
+
+                    <h4>Cofler Rocklets</h4>
+
+                    <div class="precio">$2.100</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Cofler Rocklets', 2100)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMIDAS -->
+
+        <section class="categoria">
+
+            <h3>🥐 Comidas</h3>
+
+            <div class="productos-grid">
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://th.bing.com/th/id/R.4e12b5538461e61be8de904275b62bb5?rik=DI4PL3Ks0HO8FQ&riu=http%3a%2f%2frazaitaliana.com%2fwp-content%2fuploads%2f2020%2f08%2fpizzetas-1024x682.jpg&ehk=NP1nAEAtSQIiK7ySi9vDC%2bIOhA3Ybr4zfckAqt3Iev8%3d&risl=&pid=ImgRaw&r=0"
+                        alt="Pizzeta"
+                    >
+
+                    <h4>Pizzeta</h4>
+
+                    <div class="precio">$1.500 c/u</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Pizzeta', 1500)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse3.mm.bing.net/th/id/OIP.OcH3JtAZX3Ww4w_3EvaEIQHaEw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Tortita"
+                    >
+
+                    <h4>Tortita / Semita</h4>
+
+                    <div class="precio">$300</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Tortita / Semita', 300)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse1.explicit.bing.net/th/id/OIP.OYK7k8pWi93jnEuX1fhkeQHaLy?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Churro"
+                    >
+
+                    <h4>Churro</h4>
+
+                    <div class="precio">$400</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Churro', 400)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <div class="producto-emoji">
+                        ☕🥐
+                    </div>
+
+                    <h4>Café + Tortita</h4>
+
+                    <div class="precio">$1.900</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Café + Tortita', 1900)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://buenosairesconnect.com/wp-content/uploads/2013/07/factuas-696x464.jpg"
+                        alt="Facturas"
+                    >
+
+                    <h4>Factura</h4>
+
+                    <div class="precio">$500 c/u</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Factura', 500)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://e7.pngegg.com/pngimages/875/891/png-clipart-sxe1ndwich-de-milanesa-baguette-sandwich-sandwich-bread-food-photography.png"
+                        alt="Sándwich de milanesa"
+                    >
+
+                    <h4>Sándwich de milanesa</h4>
+
+                    <div class="precio">$3.500</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Sándwich de milanesa', 3500)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <div class="producto-emoji">
+                        🥪
+                    </div>
+
+                    <h4>Sándwich de jamón y queso</h4>
+
+                    <div class="precio">$2.600</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Sándwich de jamón y queso', 2600)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GOLOSINAS -->
+
+        <section class="categoria">
+
+            <h3>🍬 Golosinas</h3>
+
+            <div class="productos-grid">
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://cotillonfantasia.com.ar/wp-content/uploads/2025/12/product_picture_94db778e6f1a455f935dfc3a175d444e_638914515948845259_0_m.png"
+                        alt="Chupetín"
+                    >
+
+                    <h4>Chupetín</h4>
+
+                    <div class="precio">$400</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Chupetín', 400)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse1.mm.bing.net/th/id/OIP.-C5IEzPrp7yyVulCSqIH0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Chupetín ácido"
+                    >
+
+                    <h4>Chupetín ácido</h4>
+
+                    <div class="precio">$400</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Chupetín ácido', 400)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://catalog.alimentosaustrales.com/wp-content/uploads/2025/07/DRTALF070_2.jpg"
+                        alt="Alfajor Rasta"
+                    >
+
+                    <h4>Alfajor Rasta</h4>
+
+                    <div class="precio">$1.600</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Alfajor Rasta', 1600)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://th.bing.com/th/id/R.b6fee0b0ebd35887bf18895175296996?rik=Kqh7P4AZ9gK0vw&pid=ImgRaw&r=0"
+                        alt="Gomitas ácidas"
+                    >
+
+                    <h4>Gomitas ácidas</h4>
+
+                    <div class="precio">$1.100</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Gomitas ácidas', 1100)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://www.deliargentina.com/image/cache/catalog/product/alimentacion/mogul-pastillas-de-goma-arcor/gomitas-mogul-rollo-arcor-640x640.jpg"
+                        alt="Gomitas normales"
+                    >
+
+                    <h4>Gomitas normales</h4>
+
+                    <div class="precio">$900</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Gomitas normales', 900)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BEBIDAS -->
+
+        <section class="categoria">
+
+            <h3>🥤 Bebidas</h3>
+
+            <div class="productos-grid">
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://acdn-us.mitiendanube.com/stores/516/580/products/jugo-baggio-200-e3e9f48ad8cbe948c716226658822470-1024-1024.png"
+                        alt="Jugo Baggio"
+                    >
+
+                    <h4>Jugo Baggio 200 ml</h4>
+
+                    <div class="precio">$900</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Jugo Baggio 200 ml', 900)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://fratalmacenar.vtexassets.com/arquivos/ids/156126/7790895000782.jpg?v=638358478554870000"
+                        alt="Coca-Cola 500 ml"
+                    >
+
+                    <h4>Coca-Cola 500 ml</h4>
+
+                    <div class="precio">$2.300</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Coca-Cola 500 ml', 2300)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://d11vuao38tfjvv.cloudfront.net/files/da68060d08903f5bc7188311ee496d5f5e5eb9857aa5f18028eb8bfb8050fabf.jpg"
+                        alt="Sprite 500 ml"
+                    >
+
+                    <h4>Sprite 500 ml</h4>
+
+                    <div class="precio">$2.300</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Sprite 500 ml', 2300)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://fsa.bo/productos/12412-01.jpg"
+                        alt="Gatorade"
+                    >
+
+                    <h4>Gatorade 500 ml</h4>
+
+                    <div class="precio">$2.800</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Gatorade 500 ml', 2800)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse1.mm.bing.net/th/id/OIP.Bw4LSrPHLE0xDFUAEME36gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Agua saborizada Vida"
+                    >
+
+                    <h4>Agua saborizada Vida 500 ml</h4>
+
+                    <div class="precio">$1.400</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Agua saborizada Vida 500 ml', 1400)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://walmarthn.vtexassets.com/arquivos/ids/342849/Gaseosa-Coca-Cola-Gaseosa-Lata-355-Ml-2-8526.jpg?v=638392773924470000"
+                        alt="Coca-Cola lata"
+                    >
+
+                    <h4>Coca-Cola lata</h4>
+
+                    <div class="precio">$1.500</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Coca-Cola lata', 1500)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://vegastoreperu.com/wp-content/uploads/2024/04/Gaseosa-Sprite-Lata-355-ML.jpg"
+                        alt="Sprite lata"
+                    >
+
+                    <h4>Sprite lata</h4>
+
+                    <div class="precio">$1.500</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Sprite lata', 1500)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SNACKS -->
+
+        <section class="categoria">
+
+            <h3>🥨 Snacks</h3>
+
+            <div class="productos-grid">
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://tse1.mm.bing.net/th/id/OIP.zlQxpi1hYgMGhlu_ziFozgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Saladix caja"
+                    >
+
+                    <h4>Saladix caja</h4>
+
+                    <div class="precio">$2.000</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Saladix caja', 2000)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://th.bing.com/th/id/R.63543e329542617125c3273fd639431b?rik=5HegL94jylULkw&riu=http%3a%2f%2fwww.rimoldimayorista.com.ar%2fdatos%2fuploads%2fmod_catalogo%2f31308%2fsaladix-bolsas-30g-680ce88572b4b.jpg&ehk=rfHa01Pnna3U1d3%2bUEcTbOvD0Md20XGjQ7pY%2fWZQTIs%3d&risl=&pid=ImgRaw&r=0"
+                        alt="Saladix bolsa"
+                    >
+
+                    <h4>Saladix bolsa</h4>
+
+                    <div class="precio">$1.000</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Saladix bolsa', 1000)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://unidrogas.vtexassets.com/arquivos/ids/383648/7622201717575.jpg?v=638406577379000000"
+                        alt="Club Social"
+                    >
+
+                    <h4>Club Social</h4>
+
+                    <div class="precio">$800</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Club Social', 800)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+
+                <div class="producto">
+
+                    <img
+                        src="https://http2.mlstatic.com/D_NQ_NP_891529-MLA89840471905_082025-O.webp"
+                        alt="Rex"
+                    >
+
+                    <h4>Rex</h4>
+
+                    <div class="precio">$1.900</div>
+
+                    <button
+                        class="agregar"
+                        onclick="agregar('Rex', 1900)"
+                    >
+                        Agregar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- CARRITO -->
+
+    <aside class="carrito" id="carrito">
+
+        <div class="carrito-header">
+
+            <h2>🛒 Mi carrito</h2>
+
+            <button
+                class="cerrar"
+                onclick="cerrarCarrito()"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div id="lista-carrito"></div>
+
+
+        <div class="total">
+
+            <span>Total:</span>
+
+            <span id="total">$0</span>
+
+        </div>
+
+
+        <!-- DATOS DEL COMPRADOR -->
+
+        <div class="datos-pedido">
+
+            <h3>👤 Datos del pedido</h3>
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre"
+            >
+
+            <input
+                type="text"
+                id="apellido"
+                placeholder="Apellido"
+            >
+
+            <input
+                type="text"
+                id="curso"
+                placeholder="Curso (ej: 6° A)"
+            >
+
+
+            <h3>💳 Método de pago</h3>
+
+
+            <label class="metodo">
+
+                <input
+                    type="radio"
+                    name="pago"
+                    value="Efectivo"
+                >
+
+                💵 Efectivo
+
+            </label>
+
+
+            <label class="metodo">
+
+                <input
+                    type="radio"
+                    name="pago"
+                    value="Transferencia"
+                >
+
+
+                <input
+                    type="radio"
+                    name="pago"
+                    value="Mercado Pago"
+                >
+
+                📱 Mercado Pago
+
+            </label>
+
+
+            <button
+                class="confirmar"
+                onclick="confirmarPedido()"
+            >
+                Confirmar pedido ✅
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MENSAJE DE CONFIRMACIÓN -->
+
+    <div
+        class="mensaje-confirmacion"
+        id="mensaje-confirmacion"
+    >
+
+        <div class="confirmacion-contenido">
+
+            <div class="check">
+                ✓
+            </div>
+
+            <h2>¡Pedido confirmado!</h2>
+
+            <p id="resumen-pedido"></p>
+
+            <button
+                onclick="cerrarConfirmacion()"
+            >
+                Cerrar
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>🏫 Kiosco CESAP</p>
+
+        <p>
+            
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+    <script src="/script.js"></script>
+  </body>
+
+</html>
